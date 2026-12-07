@@ -1,0 +1,6 @@
+{
+  "name": "Maélys Dinna — Assistante Vocale",
+  "description": "Assistante vocale multilingue et portfolio professionnel de Maélys Dinna (Business Engineering & Sales Operations).",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

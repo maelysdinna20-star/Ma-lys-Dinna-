@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --color-cream: #fcf7f5;
+  --color-blush: #f7ece9;
+  --color-blush-soft: #fdfaf9;
+  --color-ink: #24191c;
+  --color-ink-muted: #5c4b50;
+  --color-ink-subtle: #8c777d;
+  --color-rose-accent: #b83353;
+  --color-rose-accent-hover: #9e2744;
+  --color-hairline: #ead9d5;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #fcf7f5;
+    color: #24191c;
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    background: linear-gradient(180deg, #fcf7f5 0%, #f9efec 45%, #fcf7f5 100%);
+    min-height: 100vh;
+  }
+
+  ::selection {
+    background-color: #f3d7de;
+    color: #24191c;
+  }
+}
+
+.font-display {
+  font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
