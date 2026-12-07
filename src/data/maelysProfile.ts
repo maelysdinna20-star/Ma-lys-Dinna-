@@ -1,4 +1,4 @@
-export type LanguageCode = "fr" | "en" | "es" | "pt" | "cr" | "ko";
+export type LanguageCode = "fr" | "en" | "es" | "cr";
 
 export interface LanguageOption {
   code: LanguageCode;
@@ -156,46 +156,6 @@ export const LANGUAGES: LanguageOption[] = [
     },
   },
   {
-    code: "pt",
-    label: "Português",
-    nativeLabel: "Português",
-    greetingPrompt:
-      "Cumprimente brevemente o visitante em português com uma voz feminina profissional e acolhedora, apresente-se como a assistente de voz de Maélys Dinna e convide-o a perguntar sobre a sua trajetória.",
-    sampleQuestions: [
-      "Qual é o cargo atual da Maélys na ARISTID?",
-      "Conte-me sobre o estágio dela em Dublin na Oxfam.",
-      "Quais ferramentas e competências ela domina?",
-    ],
-    ui: {
-      subtitle: "Assistente de voz pessoal",
-      heroRole: "Mestrado em Business Engineering · Sales Operations",
-      heroLead:
-        "Estudante de Mestrado na ESCE International Business School (La Défense) e assistente de operações comerciais na ARISTID Retail Technology, dedicada à otimização de vendas, análise de KPIs e propostas comerciais.",
-      startCall: "Falar com a assistente",
-      stopCall: "Encerrar conversa",
-      connecting: "A ligar voz…",
-      listening: "A ouvir",
-      speaking: "A responder",
-      idleStatus: "Pronta para conversar",
-      muteMic: "Silenciar",
-      unmuteMic: "Ativar microfone",
-      downloadCv: "Ver Currículo (PDF)",
-      textPlaceholder: "Escrever uma pergunta…",
-      sendButton: "Enviar",
-      emptyTranscript:
-        "Inicie uma conversa de voz em tempo real ou selecione uma pergunta abaixo.",
-      navAssistant: "Assistente",
-      navExperience: "Experiência",
-      navEducation: "Formação",
-      navContact: "Contato",
-      experienceTitle: "Experiência profissional",
-      educationTitle: "Formação académica",
-      skillsTitle: "Competências e Perfil",
-      contactTitle: "Entrar em contato",
-      seekingLabel: "À procura de emprego a longo prazo",
-    },
-  },
-  {
     code: "cr",
     label: "Créole",
     nativeLabel: "Kréyòl",
@@ -233,46 +193,6 @@ export const LANGUAGES: LanguageOption[] = [
       skillsTitle: "Konpétans épi kalité",
       contactTitle: "Pran kontak",
       seekingLabel: "Ka chèché an travay long diré",
-    },
-  },
-  {
-    code: "ko",
-    label: "Coréen",
-    nativeLabel: "한국어",
-    greetingPrompt:
-      "전문적이고 따뜻한 여성의 목소리로 방문객에게 한국어로 짧게 인사하고, Maélys Dinna의 음성 비서임을 소개한 뒤 그녀의 경력에 대해 질문해 보라고 안내하세요.",
-    sampleQuestions: [
-      "Maélys가 ARISTID에서 맡고 있는 주요 업무는 무엇인가요?",
-      "Mobilize Financial Services에서의 경력을 알려주세요.",
-      "그녀의 학력과 보유 기술이 궁금합니다.",
-    ],
-    ui: {
-      subtitle: "전담 음성 비서",
-      heroRole: "비즈니스 엔지니어링 석사 · 세일즈 오퍼레이션",
-      heroLead:
-        "ESCE 국제경영대학원(라데팡스 캠퍼스) 비즈니스 엔지니어링 석사 과정 재학 중이며, ARISTID Retail Technology에서 세일즈 오퍼레이션 어시스턴트로 근무하며 영업 프로세스 최적화 및 CRM 분석을 담당하고 있습니다.",
-      startCall: "음성 비서와 대화하기",
-      stopCall: "대화 종료",
-      connecting: "음성 연결 중…",
-      listening: "듣고 있습니다",
-      speaking: "답변 중",
-      idleStatus: "대화 준비 완료",
-      muteMic: "마이크 끄기",
-      unmuteMic: "마이크 켜기",
-      downloadCv: "이력서 보기 (PDF)",
-      textPlaceholder: "질문을 입력하세요…",
-      sendButton: "전송",
-      emptyTranscript:
-        "실시간 음성 대화를 시작하거나 아래 추천 질문을 선택해 보세요.",
-      navAssistant: "음성 비서",
-      navExperience: "경력",
-      navEducation: "학력",
-      navContact: "연락처",
-      experienceTitle: "주요 경력",
-      educationTitle: "학력 사항",
-      skillsTitle: "역량 및 강점",
-      contactTitle: "연락하기",
-      seekingLabel: "정규직 장기 채용 희망",
     },
   },
 ];

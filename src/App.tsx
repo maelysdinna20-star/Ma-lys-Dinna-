@@ -115,7 +115,7 @@ export default function App() {
                 {/* Interactive Language Selector */}
                 <div className="mt-8">
                   <p className="mb-2.5 text-xs font-medium text-[#8C777D]">
-                    Langue de conversation · 6 langues parlées couramment
+                    Langue de conversation · 4 langues parlées couramment
                   </p>
                   <div
                     role="group"
@@ -215,10 +215,10 @@ export default function App() {
             </div>
             <div>
               <p className="tabular-nums font-display text-2xl font-medium text-[#24191C]">
-                6 langues
+                4 langues
               </p>
               <p className="mt-1 text-xs text-[#8C777D]">
-                FR · EN · ES · PT · CR · KO
+                FR · EN · ES · CR
               </p>
             </div>
             <div>
